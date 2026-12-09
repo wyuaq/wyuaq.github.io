@@ -3,17 +3,18 @@
 
 #=== Under Peer Review
 
-
-=== Journal
-. Analog RF computing: A new paradigm for energy-efficient edge AI over MU-MIMO systems \[[https://arxiv.org/pdf/2605.14331 arxiv]\]\n
-*Wentao Yu*, Vincent W.S. Wong \n
-/IEEE Transactions on Wireless Communications/, in revision. \n
+=== Submitted/Preprints
 . Look before you move: Multimodal sensing-aided trajectory and beamforming design for 6DMA \[[https://arxiv.org/abs/2611.05989 arxiv]\]\n
 Zeyu Hao, *Wentao Yu*, Lutz Lampe, Vincent W.S. Wong \n
 /IEEE Journal on Selected Areas in Communications/, under review. \n
 . Sensing-assisted channel estimation for flexible-antenna systems: A unified framework \[[https://arxiv.org/pdf/2604.27626 arxiv]\]\n
 Ruoxiao Cao, *Wentao Yu*, Zixin Wang, Shenghui Song, Jun Zhang, Yi Gong, Khaled B. Letaief \n
 /IEEE Transactions on Wireless Communications/, under review. \n
+
+=== Journal Papers
+. Analog RF computing: A new paradigm for energy-efficient edge AI over MU-MIMO systems \[[https://arxiv.org/pdf/2605.14331 arxiv]\]\n
+*Wentao Yu*, Vincent W.S. Wong \n
+/IEEE Transactions on Wireless Communications/, accepted, Dec. 2026. \n
 . Deep learning-based sensing with deterministic pilots and random data payloads \[[https://ieeexplore.ieee.org/document/11661776 paper]\] \n
 Yang Li, Hengtao He, *Wentao Yu*, Jing Zhang, Chao-Kai Wen, Shi Jin \n
 /IEEE Wireless Communications Letters/, accepted, Aug. 2026, DOI: 10.1109/LWC.2026.3725823. \n
@@ -42,7 +43,7 @@ Kai Zhang, *Wentao Yu*, Hengtao He, Shenghui Song, Jun Zhang, Khaled B. Letaief 
 *Wentao Yu*, Tianyu Wang, Shaowei Wang \n
 /IEEE Transactions on Vehicular Technology/, vol. 70, no. 7, pp. 7255-7260, Jul. 2021.
 
-=== Conference
+=== Conference Papers
 . Analog RF computing for integrated data and AI flows over wireless networks \[[https://arxiv.org/pdf/2610.20841 arxiv]\] \n
 *Wentao Yu*, Vincent W.S. Wong \n
 in /Proc. IEEE Global Communications Conference (Globecom) Workshops/, Macau S.A.R., China, Dec. 2026. 
