@@ -17,13 +17,12 @@ Email: wentaoyu@ece.ubc.ca \n
 # \[[https://scholar.google.com/citations?user=lmYkUqgAAAAJ&hl=en Google Scholar]\]\[[CV.pdf Curriculum Vita]\] \n
 ~~~
 
-
 == Research Interests
 My research lies at the intersection of *machine learning*, *signal processing*, and *communications*, focusing on the convergence of AI and wireless systems across three directions:
 
 - *Wireless Computing:* developing analog RF computing architectures that reuse wireless receivers to perform on-device inference in the RF domain, enabling energy-efficient edge AI and AI-IoT.
 - *Wireless Sensing:* designing intelligent array signal processing and multimodal sensing frameworks that allow wireless systems to accurately perceive and understand complex physical environments.
-- *Wireless Communications:* leveraging model-driven deep learning and wireless foundation models to build adaptive, robust, and generalizable next-generation MIMO transceivers.
+- *Wireless Communications:* advancing model-driven deep learning and wireless foundation models to build adaptive, robust, and generalizable next-generation MIMO transceivers.
 
 Together, these directions form the foundation of my vision: building *AI-native wireless networks* that can not only communicate, but also sense and compute.
 
