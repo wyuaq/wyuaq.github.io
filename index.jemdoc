@@ -18,13 +18,22 @@ Email: wentaoyu@ece.ubc.ca \n
 ~~~
 
 
+== Research Interests
+My research lies at the intersection of *machine learning*, *signal processing*, and *communications*, focusing on the convergence of AI and wireless systems across three directions:
+
+- *Wireless Computing:* developing analog RF computing architectures that reuse wireless receivers to perform on-device inference in the RF domain, enabling energy-efficient edge AI and AI-IoT.
+- *Wireless Sensing:* designing intelligent array signal processing and multimodal sensing frameworks that allow wireless systems to accurately perceive and understand complex physical environments.
+- *Wireless Communications:* leveraging model-driven deep learning and wireless foundation models to build adaptive, robust, and generalizable next-generation MIMO transceivers.
+
+Together, these directions form the foundation of my vision: building *AI-native wireless networks* that can not only communicate, but also sense and compute.
+
 == About me
-I am currently an NSERC Postdoctoral Research Fellow with the Department of Electrical and Computer Engineering at the University of British Columbia (UBC), hosted by [https://people.ece.ubc.ca/~vincentw/Homepage/Home.html Prof. Vincent Wong]. I received my Ph.D. in Electronic and Computer Engineering from the Hong Kong University of Science and Technology (HKUST) in 2025, under the supervision of [https://ece.hkust.edu.hk/eekhaled Prof. Khaled B. Letaief]. From September 2024 to July 2025, I was a Visiting Researcher at the Research Laboratory of Electronics, Massachusetts Institute of Technology (MIT), where I worked with [https://lizhongzheng.github.io Prof. Lizhong Zheng]. Prior to that, I received my B.Eng. degree in Electronic Science and Engineering from Nanjing University in 2021.  \n
+I am currently an NSERC Postdoctoral Research Fellow with the Department of Electrical and Computer Engineering at the University of British Columbia (UBC), hosted by [https://people.ece.ubc.ca/~vincentw/Homepage/Home.html Prof. Vincent Wong]. I received my Ph.D. in Electronic and Computer Engineering from the Hong Kong University of Science and Technology (HKUST) in 2025, under the supervision of [https://ece.hkust.edu.hk/eekhaled Prof. Khaled B. Letaief]. From September 2024 to July 2025, I was a Visiting Researcher at the Research Laboratory of Electronics, Massachusetts Institute of Technology (MIT), where I worked with [https://lizhongzheng.github.io Prof. Lizhong Zheng]. Prior to that, I received my B.Eng. degree in Electronic Science and Engineering from Nanjing University in 2021. \n
 
-My research interests include *signal processing and machine learning for wireless systems*, with a focus on next-generation MIMO technologies, integrated sensing and communication, analog RF computing, and edge AI. I was a recipient of the China National Scholarship in 2018, the Hong Kong Ph.D. Fellowship Scheme (HKPFS) in 2021, and the NSERC Canada Postdoctoral Research Award (CPRA) in 2026.
-
+I was a recipient of the China National Scholarship in 2018, the Hong Kong Ph.D. Fellowship Scheme (HKPFS) in 2021, and the NSERC Canada Postdoctoral Research Award (CPRA) in 2026. I was nominated by the IEEE Signal Processing for Communications and Networking (SPCOM) Technical Committee for the IEEE Signal Processing Society (SPS) Young Author Best Paper Award in 2026. Two of my first-author papers published in IEEE Journal of Selected Topics in Signal Processing (JSTSP) were among the IEEE SPS's annual top 25 downloaded articles in 2024 and 2025, respectively.
 
 == News
+- \[2026-12-02\] Can we reuse wireless receivers for on-device AI inference? In our [https://ieeexplore.ieee.org/document/11844153 paper] accepted by IEEE Transactions on Wireless Communications (TWC), we propose *analog RF computing*, a new computing paradigm that reuses the existing RF mixers in wireless receivers to perform matrix-vector multiplications directly in the RF domain. 
 - \[2026-11-05\] [https://signalprocessingsociety.org/events/sps-webinar-holographic-mimo-communications-fundamental-limits-signal-processing-and *Invited Webinar*]: I am invited by IEEE Signal Processing Society (SPS) to present a webinar on "Holographic MIMO Communications: Fundamental Limits, Signal Processing, and Learning-Aided Design" on December 1, 2026, at 8:30 AM ET, along with [https://eeshsong.home.ece.ust.hk Prof. Shenghui Song]. You are warmly welcome to join!
 - \[2026-10-30\] [./documents/CFP_AnalogComputing.pdf *Call for Papers*]: 2027 IEEE ICC Workshop on Analog Computing for Communications (Deadline: Jan. 17, 2027). I am serving as a TPC co-chair of the workshop.
 - \[2026-09-27\] Two papers are accepted by IEEE Globecom Workshops, one on [https://arxiv.org/pdf/2605.14331 analog RF computing] and the other on generative channel estimation. See you in Macau in December! 
@@ -33,7 +42,7 @@ My research interests include *signal processing and machine learning for wirele
 - \[2026-06-09\] Our [https://ieeexplore.ieee.org/abstract/document/10556727 JSTSP paper] on learning-aided holographic MIMO communications is selected as *IEEE Signal Processing Society's annual top 25 downloaded article* from 2024 to 2025! 
 - \[2026-05-18\] One [https://ieeexplore.ieee.org/document/11534549 paper] on multimodal ISAC in low-altitude wireless networks is accepted by IEEE Journal of Selected Topics in Signal Processing (JSTSP)!
 - \[2026-02-15\] I am honored to receive the prestigious [https://nserc-crsng.canada.ca/en/funding-opportunity/canada-postdoctoral-research-award-program NSERC Canada Postdoctoral Research Award (CPRA)]. My proposal ranked *top 4\%* in the Electrical Engineering review committee. 
-- \[2026-02-12\] [https://www.mdpi.com/journal/entropy/special_issues/6PWIJ3644Q *Call for Papers*]: Entropy, Special Issue on "MIMO Wireless Communications: Information Theoretic Perspectives", co-editing with [https://lizhongzheng.github.io Prof. Lizhong Zheng]. Deadline: Nov. 30, 2026. 
+# - \[2026-02-12\] [https://www.mdpi.com/journal/entropy/special_issues/6PWIJ3644Q *Call for Papers*]: Entropy, Special Issue on "MIMO Wireless Communications: Information Theoretic Perspectives", co-editing with [https://lizhongzheng.github.io Prof. Lizhong Zheng]. Deadline: Nov. 30, 2026. 
 - \[2026-01-05\] One [https://ieeexplore.ieee.org/document/11346855 paper] on learning-based ISAC using random communication signals has been accepted by IEEE Journal on Selected Areas in Communications (JSAC)! 
 - \[2025-08-25\] I successfully defended my Ph.D. thesis at HKUST! A huge thank you to my supervisor [https://ece.hkust.edu.hk/eekhaled Prof. Khaled B. Letaief] and my committee members (Profs. [https://eejzhang.people.ust.hk Jun Zhang], [https://eermurch.home.ece.ust.hk Ross Murch], [https://cse.hkust.edu.hk/~songguo/ Song Guo], [https://www.cs.cityu.edu.hk/~yugufang/ Yuguang Fang]) for their guidance and support! 
 #- \[06-04-2025\] One [https://arxiv.org/abs/2505.02381 paper] on multimodal ISAC is accepted by IEEE PIMRC 2025. 
@@ -51,4 +60,4 @@ My research interests include *signal processing and machine learning for wirele
 # - Computer Vision, Computer Graphics, Natural Language Processing
 
 == Contact
-Feel free to drop me an email if you are interested in my research or would like to have a chat. Looking forward to hearing from you!
+Feel free to drop me an email if you are interested in my research or would like to have a chat. Looking forward to hearing from you! 

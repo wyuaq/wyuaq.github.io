@@ -1,15 +1,13 @@
 # jemdoc: menu{MENU}{publications.html}, nofooter
 == Publications 
 
-#=== Under Peer Review
-
 === Submitted/Preprints
-. Look before you move: Multimodal sensing-aided trajectory and beamforming design for 6DMA \[[https://arxiv.org/abs/2611.05989 arxiv]\]\n
-Zeyu Hao, *Wentao Yu*, Lutz Lampe, Vincent W.S. Wong \n
-/IEEE Journal on Selected Areas in Communications/, under review. \n
-. Sensing-assisted channel estimation for flexible-antenna systems: A unified framework \[[https://arxiv.org/pdf/2604.27626 arxiv]\]\n
-Ruoxiao Cao, *Wentao Yu*, Zixin Wang, Shenghui Song, Jun Zhang, Yi Gong, Khaled B. Letaief \n
-/IEEE Transactions on Wireless Communications/, under review. \n
+. Look before you move: Multimodal sensing-aided trajectory and beamforming design for 6DMA \[[https://arxiv.org/pdf/2611.05989 arXiv]\]\n\
+Zeyu Hao, *Wentao Yu*, Lutz Lampe, Vincent W\.S. Wong \n\
+/Under review./ \n
+. Sensing-assisted channel estimation for flexible-antenna systems: A unified framework \[[https://arxiv.org/pdf/2604.27626 arXiv]\]\n\
+Ruoxiao Cao, *Wentao Yu*, Zixin Wang, Shenghui Song, Jun Zhang, Yi Gong, Khaled B. Letaief \n\
+/Under review./ \n
 
 === Journal Papers
 . Analog RF computing: A new paradigm for energy-efficient edge AI over MU-MIMO systems \[[https://ieeexplore.ieee.org/document/11844153 paper]\] \[[https://arxiv.org/pdf/2605.14331 arxiv]\]\n
